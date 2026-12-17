@@ -1,0 +1,99 @@
+[
+  {
+    "file": "89fe933a24a773ce.jpg",
+    "expected": {
+      "apple": 2
+    },
+    "detections": [
+      {
+        "class": "apple",
+        "name": "Яблуко",
+        "score": 0.7125
+      },
+      {
+        "class": "apple",
+        "name": "Яблуко",
+        "score": 0.3157
+      },
+      {
+        "class": "apple",
+        "name": "Яблуко",
+        "score": 0.2997
+      },
+      {
+        "class": "apple",
+        "name": "Яблуко",
+        "score": 0.2644
+      }
+    ],
+    "label": "Окреме тестове фото з яблуком",
+    "key": "apple",
+    "screenshot": "web-apple.jpg",
+    "orientation": "wide"
+  },
+  {
+    "file": "10c3c2ebdf47da71.jpg",
+    "expected": {
+      "pear": 6
+    },
+    "detections": [
+      {
+        "class": "pear",
+        "name": "Груша",
+        "score": 0.8019
+      },
+      {
+        "class": "pear",
+        "name": "Груша",
+        "score": 0.7729
+      },
+      {
+        "class": "pear",
+        "name": "Груша",
+        "score": 0.763
+      },
+      {
+        "class": "pear",
+        "name": "Груша",
+        "score": 0.2589
+      },
+      {
+        "class": "pear",
+        "name": "Груша",
+        "score": 0.2502
+      }
+    ],
+    "label": "Окреме тестове фото з грушею",
+    "key": "pear",
+    "screenshot": "web-pear.jpg",
+    "orientation": "wide"
+  },
+  {
+    "file": "41e2356b97f775c4.jpg",
+    "expected": {
+      "pear": 1,
+      "apple": 2
+    },
+    "detections": [
+      {
+        "class": "pear",
+        "name": "Груша",
+        "score": 0.807
+      },
+      {
+        "class": "apple",
+        "name": "Яблуко",
+        "score": 0.7549
+      },
+      {
+        "class": "apple",
+        "name": "Яблуко",
+        "score": 0.4099
+      }
+    ],
+    "label": "Тестове фото з яблуками й грушею",
+    "key": "mixed",
+    "screenshot": "web-mixed.jpg",
+    "orientation": "wide"
+  }
+]

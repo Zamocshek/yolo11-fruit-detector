@@ -1,0 +1,918 @@
+[
+  {
+    "file": "7ec0563820191541.jpg",
+    "split": "test",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "Selma Broeder",
+    "title": "Apple",
+    "url": "https://www.flickr.com/photos/selma90/3675162262",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "9ba2a510cb85648d.jpg",
+    "split": "test",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "Tim Wilson",
+    "title": "Now this a caramel apple! #apple #fall #dessert #yum",
+    "url": "https://www.flickr.com/photos/timwilson/15528879106",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "f6c81c8d321c0f60.jpg",
+    "split": "test",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "michael neukirchen",
+    "title": "apple-twitter collage",
+    "url": "https://www.flickr.com/photos/newchurch/3507203338",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "dd6a32d6f8679f11.jpg",
+    "split": "test",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "Mahmut Kavici",
+    "title": "ah kalbim ben senden çok çektim",
+    "url": "https://www.flickr.com/photos/colourlover/177611909",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "89fe933a24a773ce.jpg",
+    "split": "test",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 2,
+    "author": "jeici1",
+    "title": "FruitColourNAT",
+    "url": "https://www.flickr.com/photos/jeicy-1/5174906811",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "81f670d32c59bdd9.jpg",
+    "split": "test",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "Pedro Fernandes",
+    "title": "healthy_breakfast",
+    "url": "https://www.flickr.com/photos/djprmf/15680483055",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "2cb9c8efddb5e42f.jpg",
+    "split": "val",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "ben dalton",
+    "title": "apple",
+    "url": "https://www.flickr.com/photos/noii/3780823978",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "9bf0e667c2fa03d8.jpg",
+    "split": "val",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 3,
+    "author": "A Yee",
+    "title": "Dorsett Golden -",
+    "url": "https://www.flickr.com/photos/57412095@N05/5594412594",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "d787ca9fb579fc45.jpg",
+    "split": "val",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "darwin Bell",
+    "title": "an apple a day...",
+    "url": "https://www.flickr.com/photos/darwinbell/295948051",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "8c5c8e7a603fac3e.jpg",
+    "split": "val",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 2,
+    "author": "Per Åström",
+    "title": "Eh, tvillingäpple?! Siamesisk?",
+    "url": "https://www.flickr.com/photos/perkovich/21690326122",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "c7d1b8d77ca90b86.jpg",
+    "split": "val",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 2,
+    "author": "B. Carlson",
+    "title": "Fruits de Saison 2",
+    "url": "https://www.flickr.com/photos/bcinfrance/403675289",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "e1d5de98ce2559e7.jpg",
+    "split": "val",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 4,
+    "author": "mylien_nguyen",
+    "title": "Berlin 2013",
+    "url": "https://www.flickr.com/photos/mylien-nguyen/11718526383/",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "105433f9d808d18e.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "nachans",
+    "title": "0133",
+    "url": "https://www.flickr.com/photos/pancakeplan/5880502739",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "8b072310e73add00.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 4,
+    "author": "korbé",
+    "title": "DSC_5314",
+    "url": "https://www.flickr.com/photos/30268276@N07/5832725953",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "ec27531967696a52.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "Brian Snelson",
+    "title": "Apple",
+    "url": "https://www.flickr.com/photos/exfordy/415917305",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "1124df73ba9c7557.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 2,
+    "author": "jh_tan84",
+    "title": "The grapefruit waiting to be juiced",
+    "url": "https://www.flickr.com/photos/21045446@N00/14687215870",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "c097b6e1ae80fc02.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "yurayura_naoko",
+    "title": "Apple_王林",
+    "url": "https://www.flickr.com/photos/yurayura/3034028285",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "275f429194a6683a.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 2,
+    "author": "Christopher Paquette",
+    "title": "Green Apples",
+    "url": "https://www.flickr.com/photos/chpaquette/2195708014/",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "c6d837e74eccd9a0.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "Gabriel González",
+    "title": "Zoom 200mm.",
+    "url": "https://www.flickr.com/photos/gaby1/12150859086",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "cfe6cb38a72a4397.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "isumelzo",
+    "title": "Manzana",
+    "url": "https://www.flickr.com/photos/isasu/431295035",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "5bed6fc231e0168f.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "knuton",
+    "title": "Apple Owl",
+    "url": "https://www.flickr.com/photos/7184189@N04/3533724562",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "cf2db30d704d71e4.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "TheBusyBrain",
+    "title": "Apples & Oranges - They Don't Compare",
+    "url": "https://www.flickr.com/photos/thebusybrain/2492945625",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "e417ab70bcfa87b0.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "Ines Hegedus-Garcia",
+    "title": "Be Different",
+    "url": "https://www.flickr.com/photos/miamism/6698429123",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "3ae432176001fcca.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "cbransto",
+    "title": "Green Apple",
+    "url": "https://www.flickr.com/photos/cbransto/3857287361",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "8fa79acb97f1b7bb.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 3,
+    "author": "Nidhi Srivastava",
+    "title": "Fruits",
+    "url": "https://www.flickr.com/photos/keeperofthekeys/15308766835",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "38ad44fc3223245e.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "Emmett Tullos",
+    "title": "DSCF0031",
+    "url": "https://www.flickr.com/photos/emmett_ns_tullos/5845976881",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "9ebc4544e2ef3c0c.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 2,
+    "author": "Niklas E",
+    "title": "Fruktkompott",
+    "url": "https://www.flickr.com/photos/53918041@N05/20564661803",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "e8ae2612058aa6ee.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 4,
+    "author": "~*~Phylli~*~",
+    "title": "Lamp and apples ;D",
+    "url": "https://www.flickr.com/photos/39685850@N05/3654344147",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "d063738ddb1cd0b7.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "Duncan Hull",
+    "title": "το μήλο  apple",
+    "url": "https://www.flickr.com/photos/dullhunk/5453701353",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "ddde9539f854c1d6.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 3,
+    "author": "Patrick Bombaert",
+    "title": "Vibrant colored green apple in close-up",
+    "url": "https://www.flickr.com/photos/capture-creation/20652804449",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "60e323b9155aeab8.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "Kheng Cheng TOH",
+    "title": "Fruits",
+    "url": "https://www.flickr.com/photos/36000391@N07/4471969356",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "3e810338e95a9cee.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "Black Zero",
+    "title": "A Green Apple, it costs Rs 110 per piece.",
+    "url": "https://www.flickr.com/photos/zillay/6633779563",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "1aec902b1a6e3dc2.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "RonAlmog",
+    "title": "שנה טובה",
+    "url": "https://www.flickr.com/photos/ronalmog/2897850235",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "489785870d3d99fd.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "kellinahandbasket",
+    "title": "Apple Carving",
+    "url": "https://www.flickr.com/photos/kellinahandbasket/57180417",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "f3ceb97518cbf24f.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "Berit Watkin",
+    "title": "apple",
+    "url": "https://www.flickr.com/photos/ben124/5974718420",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "078821d86db99fc9.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 2,
+    "author": "Matleena Laakso",
+    "title": "Omenapuu Åkerö",
+    "url": "https://www.flickr.com/photos/matleenalaakso/8154112499",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "a741179a0cf5aab0.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "Smabs Sputzer",
+    "title": "A Bowl of Fruit. Surely 5",
+    "url": "https://www.flickr.com/photos/10413717@N08/12058055215",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "8fc762236776e0ca.jpg",
+    "split": "train",
+    "classes": [
+      "apple"
+    ],
+    "boxes": 1,
+    "author": "Joy",
+    "title": "Fruit arrangement for pavlova",
+    "url": "https://www.flickr.com/photos/joyosity/9395230271",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "4f074df569ef0be9.jpg",
+    "split": "test",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 2,
+    "author": "Post Memes",
+    "title": "Clever Buddha Pears",
+    "url": "https://www.flickr.com/photos/postmemes/16356804021",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "cece28f8545d6af5.jpg",
+    "split": "test",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 1,
+    "author": "Tim Regan",
+    "title": "108th of 5th 365: Testing our segmentation app with a pear",
+    "url": "https://www.flickr.com/photos/dumbledad/17687115554",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "10c3c2ebdf47da71.jpg",
+    "split": "test",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 6,
+    "author": "born1945",
+    "title": "Pears",
+    "url": "https://www.flickr.com/photos/12567713@N00/33666750",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "26e3c586f4cb8653.jpg",
+    "split": "test",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 2,
+    "author": "Keith Williamson",
+    "title": "An ugly pair",
+    "url": "https://www.flickr.com/photos/elwillo/4527318673",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "eda759462ab87b16.jpg",
+    "split": "test",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 1,
+    "author": "Đức-Huy",
+    "title": "Bưởi -bòng",
+    "url": "https://www.flickr.com/photos/duc_huy/6611754477",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "30ab08ede5bbfff9.jpg",
+    "split": "val",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 6,
+    "author": "FotoGuy 49057",
+    "title": "Pears",
+    "url": "https://flickr.com/28682774@N00/16186496371",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "27a186e12640b5d6.jpg",
+    "split": "val",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 1,
+    "author": "Apple and Pear Australia Ltd",
+    "title": "Corella pear",
+    "url": "https://www.flickr.com/photos/applesnpearsau/11923594156",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "27612ebdab64edb5.jpg",
+    "split": "val",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 1,
+    "author": "j bizzie",
+    "title": "#freckles r so #cute fruity #foodporn raw #organic etc",
+    "url": "https://www.flickr.com/photos/k9d/11587372745",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "1cd27a201eddfbe9.jpg",
+    "split": "val",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 2,
+    "author": "David Wright",
+    "title": "Pear with Wasp",
+    "url": "https://www.flickr.com/photos/dhwright/6095805091/",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "6ac0782824334fb5.jpg",
+    "split": "val",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 1,
+    "author": "S B",
+    "title": "Pear",
+    "url": "https://www.flickr.com/photos/sarahbaker/272685229",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "08794617c6a8ae2e.jpg",
+    "split": "train",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 2,
+    "author": "Maurina Rara",
+    "title": "Today's bento: Chicken and Cheese Martabak Wraps, Cotton Bananas (haha), Pears, Doritos and a donated Salted Caramel Cupcake.",
+    "url": "https://www.flickr.com/photos/maurina/8571279828",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "6718bab57844b939.jpg",
+    "split": "train",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 2,
+    "author": "BY-YOUR-⌘",
+    "title": "Wild Apple-ish, proly quince.",
+    "url": "https://www.flickr.com/photos/aparejador/6654824559",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "fc65fa64282ef3b2.jpg",
+    "split": "train",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 1,
+    "author": "Nagarjun Kandukuru",
+    "title": "Sweet Lime",
+    "url": "https://www.flickr.com/photos/nagarjun/16245747958",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "579c6a3fe214d0db.jpg",
+    "split": "train",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 1,
+    "author": "Rennett Stowe",
+    "title": "Pear on a Tree",
+    "url": "https://www.flickr.com/photos/tomsaint/6080932705",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "621d666570933209.jpg",
+    "split": "train",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 1,
+    "author": "Avia Venefica",
+    "title": "Pear - Colored Pencil - Avia Venefica",
+    "url": "https://www.flickr.com/photos/avenefica/6070188534",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "48f25208f8bb1178.jpg",
+    "split": "train",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 1,
+    "author": "Thomas Au",
+    "title": "Pears",
+    "url": "https://www.flickr.com/photos/mk_is_here/12345416233",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "e9e7fbb00438b4bf.jpg",
+    "split": "train",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 1,
+    "author": "João Medeiros",
+    "title": "Eugenia klotzschiana",
+    "url": "https://www.flickr.com/photos/cerrados/4209341411",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "211caaa2803edff4.jpg",
+    "split": "train",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 6,
+    "author": "Alex &quot;Skud&quot; Bayley",
+    "title": "poached pears",
+    "url": "https://www.flickr.com/photos/alexsbayley/7464646090",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "e647430f1dc2215c.jpg",
+    "split": "train",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 1,
+    "author": "Swallowtail Garden Seeds",
+    "title": "Pear 'Duchesse D'angouleme. Annales de flore et de pomone- ou journal des jardins et des champs, vol. 6 (1837-1838)",
+    "url": "https://www.flickr.com/photos/swallowtailgardenseeds/14727246783",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "2cff67b07b9d2397.jpg",
+    "split": "train",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 1,
+    "author": "Mover el Bigote",
+    "title": "IMG_20150606_160559",
+    "url": "https://www.flickr.com/photos/moverelbigote/18420833020/",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "38fdcca9be378d95.jpg",
+    "split": "train",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 1,
+    "author": "Kiran Foster",
+    "title": "pear",
+    "url": "https://www.flickr.com/photos/rueful/5906546599",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "5b5482686c6cce77.jpg",
+    "split": "train",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 1,
+    "author": "Dominik Schwind",
+    "title": "Not too hungry today.",
+    "url": "https://www.flickr.com/photos/dominik/6169735386",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "cef74fd72d16d204.jpg",
+    "split": "train",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 2,
+    "author": "Ben Sutherland",
+    "title": "A cracking pear",
+    "url": "https://flickr.com/60179301@N00/19920034090",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "2d3bf81d68393650.jpg",
+    "split": "train",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 1,
+    "author": "eskeephoto",
+    "title": "Halo is coming down",
+    "url": "https://www.flickr.com/photos/eskeephoto/19840390272",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "2699aeff9eb68538.jpg",
+    "split": "train",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 2,
+    "author": "mauroguanandi",
+    "title": "Abacates (Persea americana). centro america native",
+    "url": "https://www.flickr.com/photos/mauroguanandi/4201748978",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "b2b4fde8435b8277.jpg",
+    "split": "train",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 1,
+    "author": "Matt Jiggins",
+    "title": "Ladybug eats Pear",
+    "url": "https://www.flickr.com/photos/mattjiggins/3942902504",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "4d80223ee7949297.jpg",
+    "split": "train",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 1,
+    "author": "B.",
+    "title": "1:30pm - Thursday 2.7.08",
+    "url": "https://www.flickr.com/photos/8561899@N04/2253709573",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "7b1d16b3b24d14a5.jpg",
+    "split": "train",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 3,
+    "author": "Lee Coursey",
+    "title": "Pears at Hawkshead Winery",
+    "url": "https://www.flickr.com/photos/leeco/8534769329",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "5eaf1df0f9982b60.jpg",
+    "split": "train",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 9,
+    "author": "Jameson Fink",
+    "title": "Pears are outstanding. #urbantoislandcider #waciderweek @nwcider",
+    "url": "https://www.flickr.com/photos/jamesonfink/20802005683",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "42f20be38edecce2.jpg",
+    "split": "train",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 2,
+    "author": "Nick Allen",
+    "title": "Home grown Nachi Pears",
+    "url": "https://www.flickr.com/photos/nickwallen/6061899464",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "028aa72dfbd6c15b.jpg",
+    "split": "train",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 3,
+    "author": "Gail Frederick",
+    "title": "Decorative art in the Seaside Grill",
+    "url": "https://www.flickr.com/photos/galfred/341468003",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "4fa6d92bb4d4ec22.jpg",
+    "split": "train",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 1,
+    "author": "Vegan Feast Catering",
+    "title": "Seckel Pear",
+    "url": "https://www.flickr.com/photos/veganfeast/4466279290",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "c26489dcb67c63d5.jpg",
+    "split": "train",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 4,
+    "author": "jimsohn1",
+    "title": "AHS-00003",
+    "url": "https://www.flickr.com/photos/sodigital/3785475583",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "2f1c2110df3bfafe.jpg",
+    "split": "train",
+    "classes": [
+      "pear"
+    ],
+    "boxes": 4,
+    "author": "Steven Jackson",
+    "title": "Bartlettpears",
+    "url": "https://www.flickr.com/photos/jackson3/3860359915",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "41e2356b97f775c4.jpg",
+    "split": "test",
+    "classes": [
+      "apple",
+      "pear"
+    ],
+    "boxes": 3,
+    "author": "Truth 4 all",
+    "title": "Trying out white background lighting setups for product photography #food #fruits #red #orange #green #background #beautiful #colors #vibrant #multicolor #photooftheday",
+    "url": "https://www.flickr.com/photos/45639276@N05/16689620466",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "4cb6c76e449a3675.jpg",
+    "split": "val",
+    "classes": [
+      "apple",
+      "pear"
+    ],
+    "boxes": 2,
+    "author": "charles steuck",
+    "title": "Untitled",
+    "url": "https://www.flickr.com/photos/charlessteuck/6709124469",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "c2c19be58ed7280b.jpg",
+    "split": "train",
+    "classes": [
+      "apple",
+      "pear"
+    ],
+    "boxes": 4,
+    "author": "Laura Bittner",
+    "title": "two-oh-eight/three-sixty-five",
+    "url": "https://www.flickr.com/photos/wolfsavard/5391427542/",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "file": "0da61cd490c57814.jpg",
+    "split": "train",
+    "classes": [
+      "apple",
+      "pear"
+    ],
+    "boxes": 6,
+    "author": "~Pawsitive~Candie_N",
+    "title": "FC 11-27",
+    "url": "https://www.flickr.com/photos/scjn/5211082131",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  }
+]

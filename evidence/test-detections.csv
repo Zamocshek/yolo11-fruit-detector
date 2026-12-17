@@ -1,0 +1,13 @@
+﻿image,expected,detected
+10c3c2ebdf47da71.jpg,{'pear': 6},{'pear': 5}
+26e3c586f4cb8653.jpg,{'pear': 2},{'pear': 3}
+41e2356b97f775c4.jpg,"{'pear': 1, 'apple': 2}","{'pear': 1, 'apple': 2}"
+4f074df569ef0be9.jpg,{'pear': 2},{'pear': 2}
+7ec0563820191541.jpg,{'apple': 1},{'apple': 1}
+81f670d32c59bdd9.jpg,{'apple': 1},{}
+89fe933a24a773ce.jpg,{'apple': 2},{'apple': 4}
+9ba2a510cb85648d.jpg,{'apple': 1},{}
+cece28f8545d6af5.jpg,{'pear': 1},{'pear': 1}
+dd6a32d6f8679f11.jpg,{'apple': 1},{'apple': 1}
+eda759462ab87b16.jpg,{'pear': 1},{'pear': 1}
+f6c81c8d321c0f60.jpg,{'apple': 1},{'apple': 1}

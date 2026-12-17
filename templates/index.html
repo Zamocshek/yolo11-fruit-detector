@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Детектор фруктів</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script defer src="{{ url_for('static', filename='app.js') }}"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Детектор фруктів</h1>
+      <p>Завантажте фото. Модель YOLO11 знайде яблука й груші та позначить їх рамками.</p>
+    </header>
+    <div class="workspace">
+      <section class="panel inputs" aria-labelledby="input-title">
+        <h2 id="input-title">Вхідне фото</h2>
+        <form id="upload-form" enctype="multipart/form-data">
+          <label for="image">Оберіть JPG, PNG або WebP до 12 МБ</label>
+          <input type="file" id="image" name="image" accept="image/jpeg,image/png,image/webp" required>
+          <img id="preview" alt="Завантажене фото" hidden>
+          <button type="submit">Знайти фрукти</button>
+        </form>
+      </section>
+      <section class="panel outputs" aria-labelledby="result-title">
+        <h2 id="result-title">Результат</h2>
+        <p id="status" role="status" aria-live="polite">Тут з’явиться фото з позначеними фруктами.</p>
+        <img id="result-img" alt="Фото з рамками навколо знайдених фруктів" hidden>
+        <ul id="detections" aria-label="Виявлені фрукти" hidden></ul>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

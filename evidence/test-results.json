@@ -1,0 +1,233 @@
+{
+  "test_images": 12,
+  "metrics": {
+    "metrics/precision(B)": 0.5779829187519865,
+    "metrics/recall(B)": 0.7749203669391413,
+    "metrics/mAP50(B)": 0.7277403019557276,
+    "metrics/mAP50-95(B)": 0.4901015154039028,
+    "fitness": 0.4901015154039028
+  },
+  "classes": [
+    {
+      "class": "apple",
+      "precision": 0.5668882917355222,
+      "recall": 0.7777777777777778,
+      "mAP50": 0.7546707193515707,
+      "mAP50_95": 0.5914912987660886
+    },
+    {
+      "class": "pear",
+      "precision": 0.5890775457684508,
+      "recall": 0.7720629561005049,
+      "mAP50": 0.7008098845598846,
+      "mAP50_95": 0.38871173204171683
+    }
+  ],
+  "web_test": [
+    {
+      "file": "10c3c2ebdf47da71.jpg",
+      "expected": {
+        "pear": 6
+      },
+      "detections": [
+        {
+          "class": "pear",
+          "name": "Груша",
+          "score": 0.8019
+        },
+        {
+          "class": "pear",
+          "name": "Груша",
+          "score": 0.7729
+        },
+        {
+          "class": "pear",
+          "name": "Груша",
+          "score": 0.763
+        },
+        {
+          "class": "pear",
+          "name": "Груша",
+          "score": 0.2589
+        },
+        {
+          "class": "pear",
+          "name": "Груша",
+          "score": 0.2502
+        }
+      ]
+    },
+    {
+      "file": "26e3c586f4cb8653.jpg",
+      "expected": {
+        "pear": 2
+      },
+      "detections": [
+        {
+          "class": "pear",
+          "name": "Груша",
+          "score": 0.8636
+        },
+        {
+          "class": "pear",
+          "name": "Груша",
+          "score": 0.6187
+        },
+        {
+          "class": "pear",
+          "name": "Груша",
+          "score": 0.4638
+        }
+      ]
+    },
+    {
+      "file": "41e2356b97f775c4.jpg",
+      "expected": {
+        "pear": 1,
+        "apple": 2
+      },
+      "detections": [
+        {
+          "class": "pear",
+          "name": "Груша",
+          "score": 0.807
+        },
+        {
+          "class": "apple",
+          "name": "Яблуко",
+          "score": 0.7549
+        },
+        {
+          "class": "apple",
+          "name": "Яблуко",
+          "score": 0.4099
+        }
+      ]
+    },
+    {
+      "file": "4f074df569ef0be9.jpg",
+      "expected": {
+        "pear": 2
+      },
+      "detections": [
+        {
+          "class": "pear",
+          "name": "Груша",
+          "score": 0.3669
+        },
+        {
+          "class": "pear",
+          "name": "Груша",
+          "score": 0.3411
+        }
+      ]
+    },
+    {
+      "file": "7ec0563820191541.jpg",
+      "expected": {
+        "apple": 1
+      },
+      "detections": [
+        {
+          "class": "apple",
+          "name": "Яблуко",
+          "score": 0.9561
+        }
+      ]
+    },
+    {
+      "file": "81f670d32c59bdd9.jpg",
+      "expected": {
+        "apple": 1
+      },
+      "detections": []
+    },
+    {
+      "file": "89fe933a24a773ce.jpg",
+      "expected": {
+        "apple": 2
+      },
+      "detections": [
+        {
+          "class": "apple",
+          "name": "Яблуко",
+          "score": 0.7125
+        },
+        {
+          "class": "apple",
+          "name": "Яблуко",
+          "score": 0.3157
+        },
+        {
+          "class": "apple",
+          "name": "Яблуко",
+          "score": 0.2997
+        },
+        {
+          "class": "apple",
+          "name": "Яблуко",
+          "score": 0.2644
+        }
+      ]
+    },
+    {
+      "file": "9ba2a510cb85648d.jpg",
+      "expected": {
+        "apple": 1
+      },
+      "detections": []
+    },
+    {
+      "file": "cece28f8545d6af5.jpg",
+      "expected": {
+        "pear": 1
+      },
+      "detections": [
+        {
+          "class": "pear",
+          "name": "Груша",
+          "score": 0.4267
+        }
+      ]
+    },
+    {
+      "file": "dd6a32d6f8679f11.jpg",
+      "expected": {
+        "apple": 1
+      },
+      "detections": [
+        {
+          "class": "apple",
+          "name": "Яблуко",
+          "score": 0.9921
+        }
+      ]
+    },
+    {
+      "file": "eda759462ab87b16.jpg",
+      "expected": {
+        "pear": 1
+      },
+      "detections": [
+        {
+          "class": "pear",
+          "name": "Груша",
+          "score": 0.6455
+        }
+      ]
+    },
+    {
+      "file": "f6c81c8d321c0f60.jpg",
+      "expected": {
+        "apple": 1
+      },
+      "detections": [
+        {
+          "class": "apple",
+          "name": "Яблуко",
+          "score": 0.969
+        }
+      ]
+    }
+  ]
+}
